@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Felicja//Chrzest 2027//PL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:chrzest-felicji-20270221-0930@zaproszenie.local
+DTSTAMP:20261220T200000Z
+DTSTART:20270221T083000Z
+SUMMARY:Chrzest Święty Felicji
+LOCATION:Kościół pw. św. Siostry Faustyny Kowalskiej\, Naprawa 545\, P
+ olska
+DESCRIPTION:Msza Święta o 9:30 w Naprawie. Po Mszy Świętej przyjęcie 
+ chrzcielne w Karczmie „Pod Dębem”\, Krzeczów 182.
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
